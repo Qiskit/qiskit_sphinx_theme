@@ -6,6 +6,7 @@ build-backend = "sphinx_theme_builder"
 name = "qiskit-sphinx-theme"
 description = "A Sphinx theme for Qiskit and Qiskit Ecosystem projects"
 readme = "README.md"
+requires-python = ">=3.11"
 dynamic = ["version"]
 
 license = "Apache-2.0"
@@ -18,6 +19,11 @@ classifiers = [
     "Intended Audience :: System Administrators",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Internet",
     "Topic :: Software Development :: Documentation",
     "Framework :: Sphinx :: Theme",
