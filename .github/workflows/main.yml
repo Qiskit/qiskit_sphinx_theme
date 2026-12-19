@@ -59,8 +59,6 @@ jobs:
           path: snapshot_results/
 
   python-latest:
-    # Lint, unit tests and the example docs build on the newest supported Python.
-    # The visual regression tests stay in the `docs` job, since rendering does not depend on Python.
     name: Python 3.14
     runs-on: ubuntu-latest
     if: github.repository_owner == 'Qiskit'
