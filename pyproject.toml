@@ -1,5 +1,5 @@
 [build-system]
-requires = ["sphinx-theme-builder>=0.2.0b2"]
+requires = ["sphinx-theme-builder>=0.3.1"]
 build-backend = "sphinx_theme_builder"
 
 [project]
@@ -8,14 +8,14 @@ description = "A Sphinx theme for Qiskit and Qiskit Ecosystem projects"
 readme = "README.md"
 dynamic = ["version"]
 
-license = { file = "LICENSE" }
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 authors = [{ name = "Qiskit Development Team", email = "qiskit@us.ibm.com" }]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: Web Environment",
     "Intended Audience :: Developers",
     "Intended Audience :: System Administrators",
-    "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Topic :: Internet",
